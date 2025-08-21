@@ -1,5 +1,5 @@
 import adrig from './Adrig_logo.png';
-import aws from './Aws.png';
+import aws from './aws.png';
 import azure from './Azure.png';
 import datadrone from './DataDrone.png';
 import gcp from './GCP.png';
