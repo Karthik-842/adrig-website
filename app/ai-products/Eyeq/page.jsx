@@ -1,9 +1,5 @@
 "use client";
-import Navbar from "@/app/components/Navbar";
-import Contact from "@/app/components/Contact";
-import Footer from "@/app/components/Footer";
 import { ArrowRight } from "lucide-react";
-import FixedButton from "@/app/components/FixedButton";
 import { eyeq, eyeqfeature } from "@/app/assets/assets";
 import Image from "next/image";
 export default function EyeqPage() {

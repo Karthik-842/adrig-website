@@ -1,8 +1,4 @@
 "use client";
-import Navbar from "@/app/components/Navbar";
-import Contact from "@/app/components/Contact";
-import Footer from "@/app/components/Footer";
-import FixedButton from "@/app/components/FixedButton";
 import { assets, predicis } from "@/app/assets/assets";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
