@@ -1,9 +1,5 @@
 "use client";
-import Navbar from "@/app/components/Navbar";
-import Contact from "@/app/components/Contact";
-import Footer from "@/app/components/Footer";
 import React from "react";
-import FixedButton from "@/app/components/FixedButton";
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { cvfeature, cvworks } from "@/app/assets/assets";
@@ -11,8 +7,6 @@ import { cvfeature, cvworks } from "@/app/assets/assets";
 export default function ComputerVision() {
   return (
     <>
-      <Navbar />
-      <FixedButton />
       <section>
         <div className="flex flex-col items-center justify-center w-full min-h-[250px] bg-blue-900 gap-4 mt-10 px-4 py-10">
           <p className="text-3xl font-bold text-center text-white md:text-4xl">
@@ -94,8 +88,6 @@ export default function ComputerVision() {
           </div>
         </section>
       </section>
-      <Contact />
-      <Footer />
     </>
   );
 }

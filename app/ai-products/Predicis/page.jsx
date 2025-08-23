@@ -10,8 +10,6 @@ import { ArrowRight } from "lucide-react";
 export default function Predicis() {
   return (
     <>
-      <Navbar />
-      <FixedButton />
       <section>
         <div className="flex flex-col items-center justify-center w-full min-h-[250px] bg-blue-900 gap-4 mt-12 md:mt-16 px-4 py-12 md:py-16">
           <p className="text-3xl font-bold text-center text-white md:text-5xl">
@@ -88,11 +86,6 @@ export default function Predicis() {
           </p>
         </section>
       </section>
-
-      <section id="contact">
-        <Contact />
-      </section>
-      <Footer />
     </>
   );
 }
