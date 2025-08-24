@@ -76,8 +76,7 @@ export const categories={
     
 };
 
-export const tech=[Aws,azure,gcp,lifco,datadrone,elan];
-
+export const tech=[azure,gcp,lifco,datadrone,elan];
 
 export const services =[
   {id:'72+',name:'AI Developers'},
