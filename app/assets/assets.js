@@ -1,5 +1,5 @@
 import adrig from './Adrig_logo.png';
-import aws from './aws.png';
+import Aws from './Aws.png';
 import azure from './Azure.png';
 import datadrone from './DataDrone.png';
 import gcp from './GCP.png';
@@ -76,7 +76,7 @@ export const categories={
     
 };
 
-export const tech=[aws,azure,gcp,lifco,datadrone,elan];
+export const tech=[Aws,azure,gcp,lifco,datadrone,elan];
 
 export const services =[
   {id:'72+',name:'AI Developers'},
