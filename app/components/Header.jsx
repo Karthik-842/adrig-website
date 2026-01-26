@@ -10,7 +10,7 @@ export default function Header() {
       <div className="flex flex-col-reverse md:flex-row items-center justify-between w-full bg-blue-900 min-h-[650px] px-6 md:px-10 py-10">
         <div className="flex flex-col max-w-xl gap-6 text-center md:pl-5 md:text-left">
           <p className="font-serif text-2xl font-semibold leading-snug text-white sm:text-3xl md:text-4xl">
-            AI development company enabling innovation and rapid development
+            AI development company enabling innovation and rapid development.
           </p>
           <p className="text-lg font-medium text-white sm:text-xl md:text-2xl">
             We build cutting-edge AI solutions for startups and enterprises
